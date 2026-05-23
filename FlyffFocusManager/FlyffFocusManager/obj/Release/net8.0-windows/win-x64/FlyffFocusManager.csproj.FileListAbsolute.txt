@@ -1,0 +1,14 @@
+C:\Users\codee\Desktop\Flyff Focus Manager\FlyffFocusManager\FlyffFocusManager\bin\Release\net8.0-windows\win-x64\FlyffFocusManager.exe
+C:\Users\codee\Desktop\Flyff Focus Manager\FlyffFocusManager\FlyffFocusManager\bin\Release\net8.0-windows\win-x64\FlyffFocusManager.deps.json
+C:\Users\codee\Desktop\Flyff Focus Manager\FlyffFocusManager\FlyffFocusManager\bin\Release\net8.0-windows\win-x64\FlyffFocusManager.runtimeconfig.json
+C:\Users\codee\Desktop\Flyff Focus Manager\FlyffFocusManager\FlyffFocusManager\bin\Release\net8.0-windows\win-x64\FlyffFocusManager.dll
+C:\Users\codee\Desktop\Flyff Focus Manager\FlyffFocusManager\FlyffFocusManager\bin\Release\net8.0-windows\win-x64\FlyffFocusManager.pdb
+C:\Users\codee\Desktop\Flyff Focus Manager\FlyffFocusManager\FlyffFocusManager\obj\Release\net8.0-windows\win-x64\FlyffFocusManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\codee\Desktop\Flyff Focus Manager\FlyffFocusManager\FlyffFocusManager\obj\Release\net8.0-windows\win-x64\FlyffFocusManager.AssemblyInfoInputs.cache
+C:\Users\codee\Desktop\Flyff Focus Manager\FlyffFocusManager\FlyffFocusManager\obj\Release\net8.0-windows\win-x64\FlyffFocusManager.AssemblyInfo.cs
+C:\Users\codee\Desktop\Flyff Focus Manager\FlyffFocusManager\FlyffFocusManager\obj\Release\net8.0-windows\win-x64\FlyffFocusManager.csproj.CoreCompileInputs.cache
+C:\Users\codee\Desktop\Flyff Focus Manager\FlyffFocusManager\FlyffFocusManager\obj\Release\net8.0-windows\win-x64\FlyffFocusManager.dll
+C:\Users\codee\Desktop\Flyff Focus Manager\FlyffFocusManager\FlyffFocusManager\obj\Release\net8.0-windows\win-x64\refint\FlyffFocusManager.dll
+C:\Users\codee\Desktop\Flyff Focus Manager\FlyffFocusManager\FlyffFocusManager\obj\Release\net8.0-windows\win-x64\FlyffFocusManager.pdb
+C:\Users\codee\Desktop\Flyff Focus Manager\FlyffFocusManager\FlyffFocusManager\obj\Release\net8.0-windows\win-x64\FlyffFocusManager.genruntimeconfig.cache
+C:\Users\codee\Desktop\Flyff Focus Manager\FlyffFocusManager\FlyffFocusManager\obj\Release\net8.0-windows\win-x64\ref\FlyffFocusManager.dll

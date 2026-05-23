@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "jar0QESJPi4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\codee\\Desktop\\Flyff Focus Manager\\FlyffFocusManager\\FlyffFocusManager\\FlyffFocusManager.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\codee\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.27\\microsoft.net.illink.tasks.8.0.27.nupkg.sha512"
+  ],
+  "logs": []
+}
